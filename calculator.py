@@ -1,0 +1,2 @@
+print("ADDITION:",10+20)
+print("SUBRACTION:",39*24)
